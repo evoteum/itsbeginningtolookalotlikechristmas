@@ -1,7 +1,7 @@
 replicaCount: 3
 image:
   repository: quay.io/evoteum/itsbeginningtolookalotlikechristmas
-  tag: 2026-12-18-a521c0c
+  tag: 2026-12-19-0bbbee7
 hpa:
   maxReplicas: 10
   targetCPUUtilizationPercentage: 70
